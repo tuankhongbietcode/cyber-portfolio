@@ -1049,6 +1049,61 @@ body.term-open { overflow: hidden; }
 
 .cases { border-top: 1px solid var(--line-2); }
 
+/* Recognition and method, after the case files: who credits the work, and the rules it follows. */
+.credits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 5vw, 64px);
+  margin-top: clamp(40px, 6vw, 64px);
+}
+.credits__h { font-size: clamp(1.05rem, 1.9vw, 1.25rem); font-weight: 600; letter-spacing: -.02em; }
+.credits__note { margin-top: 6px; max-width: 48ch; color: var(--dim); font-size: .86rem; line-height: 1.6; }
+.credits__list { margin: 18px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line-2); }
+.credits__list a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 16px;
+  padding: 11px 2px;
+  border-bottom: 1px solid var(--line-2);
+  color: var(--dim);
+  font-size: .82rem;
+  line-height: 1.45;
+  text-decoration: none;
+  transition: color var(--t-fast), padding var(--t-fast);
+}
+.credits__list span { grid-column: 1; grid-row: 2; }
+.credits__list a::after { content: "↗"; grid-column: 2; grid-row: 1; color: var(--mute); font-size: .75rem; }
+.credits__list b { color: var(--text); font-weight: 600; }
+.credits__list a:hover,
+.credits__list a:focus-visible { color: var(--text); padding-left: 8px; }
+.credits__list a:hover::after,
+.credits__list a:focus-visible::after { color: var(--accent); }
+.credits__fine { margin-top: 14px; color: var(--mute); font-size: .74rem; line-height: 1.55; }
+.credits__fine a { color: var(--accent); }
+
+/* The method is a real sequence, so it is numbered. */
+.steps { margin: 18px 0 0; padding: 0; list-style: none; counter-reset: step; border-top: 1px solid var(--line-2); }
+.steps li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 3px 12px;
+  padding: 12px 2px;
+  border-bottom: 1px solid var(--line-2);
+  counter-increment: step;
+}
+.steps li::before {
+  content: counter(step, decimal-leading-zero);
+  grid-row: span 2;
+  color: var(--accent);
+  font: 500 .74rem/1.7 var(--mono);
+}
+.steps b { color: var(--text); font-size: .88rem; font-weight: 600; }
+.steps span { color: var(--dim); font-size: .82rem; line-height: 1.55; }
+@media (max-width: 820px) {
+  .credits { grid-template-columns: 1fr; }
+}
+
 .case { border-bottom: 1px solid var(--line-2); }
 
 .case__sum {

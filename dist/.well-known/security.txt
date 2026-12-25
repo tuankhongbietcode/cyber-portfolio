@@ -1,0 +1,5 @@
+Contact: mailto:anhtuanpm3939@gmail.com
+Expires: 2027-12-25T00:00:00.000Z
+Preferred-Languages: en, vi
+Canonical: https://tuankhongbietcode.github.io/cyber-portfolio/.well-known/security.txt
+Policy: https://tuankhongbietcode.github.io/cyber-portfolio/#recognition
