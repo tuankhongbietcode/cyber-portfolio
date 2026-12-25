@@ -53,7 +53,13 @@
     "attack path": "đường tấn công",
     "Cybersecurity student at Swinburne and Systems & Security Intern at Got It. I work across networks, SIEM and system administration while training in offensive security.": "Sinh viên an ninh mạng tại Swinburne và thực tập sinh hệ thống, bảo mật tại Got It. Tôi làm việc với mạng, SIEM và quản trị hệ thống, đồng thời học an ninh mạng tấn công.",
     "published GitHub Security Advisories": "advisory bảo mật đã công bố trên GitHub",
-    "Plus a Red Hat CVE · view credited reports and fixes": "Kèm một CVE của Red Hat · xem báo cáo ghi công và bản sửa",
+    "SQL injection in Red Hat Subscription Watch": "SQL injection trong Red Hat Subscription Watch",
+    "Affects": "Ảnh hưởng",
+    "Impact": "Tác động",
+    "Red Hat's hosted service that tracks customers' subscription usage": "Dịch vụ hosted của Red Hat theo dõi mức dùng subscription của khách hàng",
+    "Crafted event data could read or modify records in its database": "Dữ liệu event được dựng sẵn có thể đọc hoặc sửa bản ghi trong database của dịch vụ",
+    "Credited by Red Hat · read the advisory": "Được Red Hat ghi công · đọc advisory",
+    "Credited by the Dutch government": "Được chính phủ Hà Lan ghi công",
     "Open the terminal": "Mở terminal",
     "Status": "Trạng thái",
     "Open to internship": "Sẵn sàng thực tập",
@@ -563,7 +569,7 @@
     "DATES published 2026-11-10 to 2026-11-12": "DATES    công bố từ 2026-11-10 đến 2026-11-12",
     "CREDIT reporter and analyst on all fourteen · no CVE IDs yet": "CREDIT   người báo cáo và phân tích trên cả mười bốn · chưa có mã CVE",
 
-    /* ── case 007: CVE and credited disclosures ───────────────────────────── */
+    /* ── case 005: CVE and credited disclosures ───────────────────────────── */
     "A Red Hat CVE and credited fixes beyond payments": "Một CVE của Red Hat và các bản sửa được ghi công ngoài mảng thanh toán",
     "SQL injection in Red Hat's rhsm-subscriptions, a login CSRF in the Dutch government's NL Wallet, two token-handling flaws in the SMART on FHIR client and an authorisation flaw in botble/api — each fixed and credited by the vendor.": "SQL injection trong rhsm-subscriptions của Red Hat, login CSRF trong NL Wallet của chính phủ Hà Lan, hai lỗi xử lý token trong client SMART on FHIR và một lỗi phân quyền trong botble/api — tất cả đều được bên phát triển sửa và ghi công.",
     "Not every report fits one family of SDKs. These went to a large vendor, a government team and open-source maintainers through their own disclosure channels. Each was fixed, and each names me in the vendor's own record — a CVE page, release notes or a GitHub advisory.": "Không phải báo cáo nào cũng thuộc một họ SDK. Những báo cáo này được gửi tới một hãng lớn, một đội ngũ chính phủ và các maintainer mã nguồn mở qua kênh công bố riêng của họ. Tất cả đều đã được sửa, và đều ghi tên tôi trong hồ sơ của chính bên phát triển — trang CVE, release notes hoặc GitHub advisory.",

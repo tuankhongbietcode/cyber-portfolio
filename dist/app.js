@@ -666,9 +666,9 @@
         { html: '<span class="t-accent">open projects/charity-engagement.md</span>' },
         { html: '<span class="t-accent">open projects/web-assessment.md</span>' },
         { html: '<span class="t-accent">open projects/advisories.md</span>' },
+        { html: '<span class="t-accent">open projects/disclosures.md</span>' },
         { html: '<span class="t-accent">open projects/this-site.md</span>' },
         { html: '<span class="t-accent">open projects/cpts-casefiles.md</span>' },
-        { html: '<span class="t-accent">open projects/disclosures.md</span>' },
         { cls: 't-dim', text: t('or jump: open work · experience · toolkit · contact') },
       ]);
       return;

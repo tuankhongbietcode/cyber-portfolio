@@ -255,10 +255,25 @@
         I work across networks, SIEM and system administration while training in offensive security.
       </p>
 
-      <a class="hero__proof" href="#disclosures">
-        <strong>16</strong>
-        <span>published GitHub Security Advisories <small>Plus a Red Hat CVE · view credited reports and fixes <span aria-hidden="true">↗</span></small></span>
-      </a>
+      <div class="record">
+        <a class="record__cve" href="https://access.redhat.com/security/cve/CVE-2026-142124" target="_blank" rel="noopener">
+          <span class="record__top">
+            <span class="record__id" data-i18n-skip>CVE-2026-142124</span>
+            <span class="record__sev"><b data-i18n-skip>8.8</b> <span data-i18n-skip>Important</span></span>
+          </span>
+          <span class="record__meter" aria-hidden="true"><i></i></span>
+          <span class="record__title">SQL injection in Red Hat Subscription Watch</span>
+          <span class="record__facts">
+            <span class="record__row"><em>Affects</em><span>Red Hat's hosted service that tracks customers' subscription usage</span></span>
+            <span class="record__row"><em>Impact</em><span>Crafted event data could read or modify records in its database</span></span>
+          </span>
+          <span class="record__credit">Credited by Red Hat · read the advisory <span aria-hidden="true">↗</span></span>
+        </a>
+        <div class="record__more">
+          <a href="#advisories"><b data-i18n-skip>16</b> published GitHub Security Advisories</a>
+          <a href="#disclosures">Credited by the Dutch government</a>
+        </div>
+      </div>
 
       <div class="actions">
         <button class="btn btn--primary" id="openTerminal" type="button">
@@ -563,7 +578,6 @@
         </div>
       </details>
 
-
       <details class="case reveal">
         <summary class="case__sum">
           <span class="case__idx">002</span>
@@ -633,7 +647,7 @@
         </div>
       </details>
 
-      <details class="case reveal" id="advisories">
+      <details class="case case--pub reveal" id="advisories">
         <summary class="case__sum">
           <span class="case__idx">004</span>
           <span class="case__main">
@@ -691,67 +705,9 @@
             package ships a fix — the part of security work that actually protects the merchants using them.</p>
         </div>
       </details>
-
-      <details class="case case--live reveal">
+      <details class="case case--pub reveal" id="disclosures">
         <summary class="case__sum">
           <span class="case__idx">005</span>
-          <span class="case__main">
-            <span class="case__title">This site — a terminal you can actually use</span>
-            <span class="case__sub">No framework, no build step. A working virtual filesystem, tab completion, and a portrait drawn from 2,473 live glyph particles.</span>
-            <span class="case__tags"><i>Front end</i><i>Canvas</i><i>Shipped</i></span>
-          </span>
-          <span class="case__chev" aria-hidden="true"></span>
-        </summary>
-        <div class="case__panel">
-          <p>The page you are reading is itself the case study. There is no framework and no build
-            step — it is plain HTML, one stylesheet, and hand-written JavaScript, which means it
-            loads fast and there is nothing between you and the source.</p>
-          <p>The shell in the hero is real: a virtual filesystem with <code>ls</code>,
-            <code>cd</code>, <code>cat</code> and <code>tree</code>, fish-style ghost completion on
-            <kbd>Tab</kbd>, command history, and a fullscreen mode on <kbd>Ctrl</kbd>+<kbd>K</kbd>.
-            The portrait above the fold is 2,473 individual glyphs on a canvas — hover it and they
-            are pushed aside and spring back to their exact home position.</p>
-          <p>The portrait is a halftone: the artwork is decomposed into cells, one glyph per cell,
-            tone carried by density rather than colour.</p>
-          <ol class="flow"><li>Decompose</li><li>Map</li><li>Render</li><li>Animate</li></ol>
-          <dl class="facts facts--inline">
-            <div><dt>Stack</dt><dd>Vanilla HTML, CSS and JavaScript — no framework, no bundler</dd></div>
-            <div><dt>Engine</dt><dd>Canvas 2D glyph field, positional particle model, fixed backing store</dd></div>
-            <div><dt>Detail</dt><dd>JSON-LD, OG/Twitter cards, manifest, self-hosted subset fonts, full no-JS fallback</dd></div>
-            <div><dt>Verify</dt><dd>View source — every line of it is right there</dd></div>
-          </dl>
-          <p class="case__proof"><b>What it demonstrates</b> Craft under constraint. Accessibility,
-            no-JS resilience and performance were treated as requirements, not clean-up work.</p>
-        </div>
-      </details>
-
-      <details class="case case--wip reveal">
-        <summary class="case__sum">
-          <span class="case__idx">006</span>
-          <span class="case__main">
-            <span class="case__title">Offensive security case files</span>
-            <span class="case__sub">Where the CPTS work will live — enumeration, foothold, escalation, pivoting, and the report that ties it together.</span>
-            <span class="case__tags"><i>CPTS</i><i>HTB Academy</i><i>In progress</i></span>
-          </span>
-          <span class="case__chev" aria-hidden="true"></span>
-        </summary>
-        <div class="case__panel">
-          <p>Nothing goes up here that I cannot reproduce from an authorised lab. Every write-up is
-            sanitised first — no flags, no credentials, no client data.</p>
-          <ol class="flow"><li>Enumerate</li><li>Foothold</li><li>Escalate</li><li>Report</li></ol>
-          <dl class="facts facts--inline">
-            <div><dt>Track</dt><dd>HTB CPTS — Certified Penetration Testing Specialist</dd></div>
-            <div><dt>Rule</dt><dd>Authorised labs only, sanitised before publishing</dd></div>
-            <div><dt>Status</dt><dd>Building — first case files land as labs complete</dd></div>
-          </dl>
-          <p class="case__proof"><b>What it demonstrates</b> Discipline about what I put my name on.
-            A case file with a flag in it is worth less than no case file at all.</p>
-        </div>
-      </details>
-
-      <details class="case reveal" id="disclosures">
-        <summary class="case__sum">
-          <span class="case__idx">007</span>
           <span class="case__main">
             <span class="case__title">A Red Hat CVE and credited fixes beyond payments</span>
             <span class="case__sub">SQL injection in Red Hat's rhsm-subscriptions, a login CSRF in the Dutch government's NL Wallet, two token-handling flaws in the SMART on FHIR client and an authorisation flaw in botble/api — each fixed and credited by the vendor.</span>
@@ -786,6 +742,64 @@
             healthcare client library.</p>
         </div>
       </details>
+
+      <details class="case case--live reveal">
+        <summary class="case__sum">
+          <span class="case__idx">006</span>
+          <span class="case__main">
+            <span class="case__title">This site — a terminal you can actually use</span>
+            <span class="case__sub">No framework, no build step. A working virtual filesystem, tab completion, and a portrait drawn from 2,473 live glyph particles.</span>
+            <span class="case__tags"><i>Front end</i><i>Canvas</i><i>Shipped</i></span>
+          </span>
+          <span class="case__chev" aria-hidden="true"></span>
+        </summary>
+        <div class="case__panel">
+          <p>The page you are reading is itself the case study. There is no framework and no build
+            step — it is plain HTML, one stylesheet, and hand-written JavaScript, which means it
+            loads fast and there is nothing between you and the source.</p>
+          <p>The shell in the hero is real: a virtual filesystem with <code>ls</code>,
+            <code>cd</code>, <code>cat</code> and <code>tree</code>, fish-style ghost completion on
+            <kbd>Tab</kbd>, command history, and a fullscreen mode on <kbd>Ctrl</kbd>+<kbd>K</kbd>.
+            The portrait above the fold is 2,473 individual glyphs on a canvas — hover it and they
+            are pushed aside and spring back to their exact home position.</p>
+          <p>The portrait is a halftone: the artwork is decomposed into cells, one glyph per cell,
+            tone carried by density rather than colour.</p>
+          <ol class="flow"><li>Decompose</li><li>Map</li><li>Render</li><li>Animate</li></ol>
+          <dl class="facts facts--inline">
+            <div><dt>Stack</dt><dd>Vanilla HTML, CSS and JavaScript — no framework, no bundler</dd></div>
+            <div><dt>Engine</dt><dd>Canvas 2D glyph field, positional particle model, fixed backing store</dd></div>
+            <div><dt>Detail</dt><dd>JSON-LD, OG/Twitter cards, manifest, self-hosted subset fonts, full no-JS fallback</dd></div>
+            <div><dt>Verify</dt><dd>View source — every line of it is right there</dd></div>
+          </dl>
+          <p class="case__proof"><b>What it demonstrates</b> Craft under constraint. Accessibility,
+            no-JS resilience and performance were treated as requirements, not clean-up work.</p>
+        </div>
+      </details>
+
+      <details class="case case--wip reveal">
+        <summary class="case__sum">
+          <span class="case__idx">007</span>
+          <span class="case__main">
+            <span class="case__title">Offensive security case files</span>
+            <span class="case__sub">Where the CPTS work will live — enumeration, foothold, escalation, pivoting, and the report that ties it together.</span>
+            <span class="case__tags"><i>CPTS</i><i>HTB Academy</i><i>In progress</i></span>
+          </span>
+          <span class="case__chev" aria-hidden="true"></span>
+        </summary>
+        <div class="case__panel">
+          <p>Nothing goes up here that I cannot reproduce from an authorised lab. Every write-up is
+            sanitised first — no flags, no credentials, no client data.</p>
+          <ol class="flow"><li>Enumerate</li><li>Foothold</li><li>Escalate</li><li>Report</li></ol>
+          <dl class="facts facts--inline">
+            <div><dt>Track</dt><dd>HTB CPTS — Certified Penetration Testing Specialist</dd></div>
+            <div><dt>Rule</dt><dd>Authorised labs only, sanitised before publishing</dd></div>
+            <div><dt>Status</dt><dd>Building — first case files land as labs complete</dd></div>
+          </dl>
+          <p class="case__proof"><b>What it demonstrates</b> Discipline about what I put my name on.
+            A case file with a flag in it is worth less than no case file at all.</p>
+        </div>
+      </details>
+
     </div>
   </section>
 
