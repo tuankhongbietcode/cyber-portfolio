@@ -1034,8 +1034,9 @@ body.term-open { overflow: hidden; }
 }
 
 /* A cross-reference back to the Experience entry this case expands on. Kept
-   quiet — it is a signpost, not a claim of its own. */
-.case__ctx {
+   quiet — it is a signpost, not a claim of its own. Scoped under .case__panel
+   so it outranks `.case__panel p`, which otherwise resets it to body size. */
+.case__panel .case__ctx {
   margin: 0 0 16px;
   font: 400 .72rem var(--mono);
   letter-spacing: .02em;
