@@ -16,7 +16,7 @@ for (const m of src.matchAll(/^\s{4}"((?:[^"\\]|\\.)*)":/gm)) {
 /* Names, numbers, dates, brands and product terms are deliberately left
    English — the dictionary is a fall-through table, not a full mirror. */const KEEP = new Set([
   'Võ Lê Anh Tuấn', 'vlat273', 'Got It', 'VNCS', 'VNPRO', 'Quỹ Nuôi Em · COS40005', 'Swinburne University of Technology',
-  'Swinburne', '01', '02', '03', '04', '05', '06', '14', '001', '002', '003', '004', '005', '006', '2026', '©',
+  'Swinburne', '01', '02', '03', '04', '05', '06', '07', '14', '16', '001', '002', '003', '004', '005', '006', '007', '2026', '©', '—',
   '1', '2', '3', '4', '5', '6', 'G1', 'G2', 'G3', 'G4',
   '↗', '↑', '/', '·', '+', 'K', 'Ctrl', '.', ',', '&rsquo;', '2023–2027', '2023', '2026.05 — 2026.08',
   '2025.11 — 2026.04', 'CPTS', 'HTB Academy', 'anhtuanpm3939@gmail.com', 'linkedin.com/in/vlat273',

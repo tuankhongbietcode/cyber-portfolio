@@ -72,13 +72,14 @@
   const year = $('#year');
   if (year) year.textContent = new Date().getFullYear();
 
-  /* Deep links to the advisory case must reveal its evidence, not just its heading. */
-  const advisoryCase = $('#advisories');
-  const openAdvisories = () => {
-    if (advisoryCase && location.hash === '#advisories') advisoryCase.open = true;
+  /* Deep links to a case (#advisories, #disclosures) must reveal its evidence, not just its heading. */
+  const openLinkedCase = () => {
+    const id = location.hash.slice(1);
+    const el = id ? document.getElementById(id) : null;
+    if (el && el.matches('details.case')) el.open = true;
   };
-  addEventListener('hashchange', openAdvisories);
-  openAdvisories();
+  addEventListener('hashchange', openLinkedCase);
+  openLinkedCase();
 
   /* Reveal on scroll.
      threshold is 0, not a fraction: with a fraction, an element has to be that
@@ -372,6 +373,28 @@
         'RULE     authorised labs only, sanitised before publishing',
         'STATUS   building — first case files land as labs complete',
       ]),
+      'disclosures.md': file([
+        '# A Red Hat CVE and credited fixes beyond payments',
+        '',
+        'Red Hat rhsm-subscriptions: SQL injection in',
+        'EventRecordRepository.findConflictingEvents. CVE-2026-142124,',
+        'Important, CVSS 8.8.',
+        '',
+        'NL Wallet (Dutch government, via NCSC-NL): admin portal PKCE',
+        'verifier not bound to the browser session (login CSRF). Fixed in',
+        'v0.8.0.',
+        '',
+        'fhirclient (SMART on FHIR): access token sent to servers other than',
+        'the FHIR server, and URL parameters overriding authorize(). Two',
+        'advisories, Moderate, fixed in 3.0.2.',
+        '',
+        'botble/api: device-token registration accepted another account.',
+        'Fixed in 2.1.24.',
+        '',
+        'FLOW     find → prove → report → publish',
+        'COUNT    1 CVE · 2 advisories · 2 release-note credits',
+        'CREDIT   named by the vendor on every item',
+      ]),
     }),
 
     '.secrets': dir({
@@ -645,6 +668,7 @@
         { html: '<span class="t-accent">open projects/advisories.md</span>' },
         { html: '<span class="t-accent">open projects/this-site.md</span>' },
         { html: '<span class="t-accent">open projects/cpts-casefiles.md</span>' },
+        { html: '<span class="t-accent">open projects/disclosures.md</span>' },
         { cls: 't-dim', text: t('or jump: open work · experience · toolkit · contact') },
       ]);
       return;
@@ -655,7 +679,7 @@
     if (res.ok && res.node.type === 'file') { cmdCat([arg]); return; }
 
     const idx = Number(arg);
-    if (Number.isInteger(idx) && idx >= 1 && idx <= 6) {
+    if (Number.isInteger(idx) && idx >= 1 && idx <= 7) {
       const card = $$('.case')[idx - 1];
       if (card) {
         card.open = true;

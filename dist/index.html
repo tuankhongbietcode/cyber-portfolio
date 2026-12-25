@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 
 <title>Võ Lê Anh Tuấn — Cybersecurity &amp; Offensive Security Portfolio</title>
-<meta name="description" content="Cybersecurity student at Swinburne and Systems &amp; Security Intern at Got It. Published 14 GitHub Security Advisories across payment and commerce SDKs.">
+<meta name="description" content="Cybersecurity student at Swinburne and Systems &amp; Security Intern at Got It. Credited on a Red Hat CVE and 16 published GitHub Security Advisories.">
 <meta name="author" content="Võ Lê Anh Tuấn">
 <meta name="keywords" content="cybersecurity, offensive security, penetration testing, CPTS, SIEM, Splunk, network security, Ho Chi Minh City">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -25,7 +25,7 @@
 
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Võ Lê Anh Tuấn — Cybersecurity &amp; Offensive Security">
-<meta property="og:description" content="Cybersecurity student at Swinburne and Systems &amp; Security Intern at Got It. 14 published GitHub Security Advisories across payment and commerce SDKs.">
+<meta property="og:description" content="Cybersecurity student at Swinburne and Systems &amp; Security Intern at Got It. Credited on a Red Hat CVE and 16 published GitHub Security Advisories.">
 <meta property="og:site_name" content="Võ Lê Anh Tuấn">
 <meta property="og:locale" content="en_US">
 <meta property="og:image:width" content="1200">
@@ -35,7 +35,7 @@
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Võ Lê Anh Tuấn — Cybersecurity &amp; Offensive Security">
-<meta name="twitter:description" content="Cybersecurity student at Swinburne and Systems &amp; Security Intern at Got It. 14 published GitHub Security Advisories across payment and commerce SDKs.">
+<meta name="twitter:description" content="Cybersecurity student at Swinburne and Systems &amp; Security Intern at Got It. Credited on a Red Hat CVE and 16 published GitHub Security Advisories.">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -180,6 +180,16 @@
         "description": "In-progress CPTS write-ups covering enumeration, foothold, privilege escalation and pivoting, published only from authorized labs after sanitizing flags and credentials.",
         "about": ["Offensive Security", "Penetration Testing", "Reporting"]
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "CreativeWork",
+        "name": "A Red Hat CVE and credited fixes beyond payments",
+        "description": "CVE-2026-142124, an SQL injection in Red Hat's rhsm-subscriptions (Important, CVSS 8.8); a login CSRF in the Dutch government's NL Wallet admin portal, fixed in v0.8.0; two token-handling advisories in the SMART on FHIR JavaScript client; and a device-token authorisation flaw in botble/api. Each fixed and credited by the vendor.",
+        "about": ["Vulnerability Disclosure", "Application Security", "CVE"]
+      }
     }
   ]
 }
@@ -245,9 +255,9 @@
         I work across networks, SIEM and system administration while training in offensive security.
       </p>
 
-      <a class="hero__proof" href="#advisories">
-        <strong>14</strong>
-        <span>published GitHub Security Advisories <small>View credited reports and fixes <span aria-hidden="true">↗</span></small></span>
+      <a class="hero__proof" href="#disclosures">
+        <strong>16</strong>
+        <span>published GitHub Security Advisories <small>Plus a Red Hat CVE · view credited reports and fixes <span aria-hidden="true">↗</span></small></span>
       </a>
 
       <div class="actions">
@@ -428,14 +438,14 @@
     <header class="sec__head reveal">
       <p class="sec__idx">02</p>
       <h2>Work</h2>
-      <p class="sec__note">Six case files. Two expand on an internship above, one on the engagement
-        above; three are new. Open one to see the evidence, not just the headline.</p>
+      <p class="sec__note">Seven case files. Two expand on an internship above, one on the engagement
+        above; four are new. Open one to see the evidence, not just the headline.</p>
     </header>
 
     <div class="wstat reveal">
-      <div><b>06</b><span>case files</span></div>
+      <div><b>07</b><span>case files</span></div>
       <div><b>02</b><span>verified professional record</span></div>
-      <div><b>14</b><span>published security advisories</span></div>
+      <div><b>16</b><span>published security advisories</span></div>
       <div><b>01</b><span>built and shipped</span></div>
       <div><b>02</b><span>in preparation</span></div>
     </div>
@@ -736,6 +746,44 @@
           </dl>
           <p class="case__proof"><b>What it demonstrates</b> Discipline about what I put my name on.
             A case file with a flag in it is worth less than no case file at all.</p>
+        </div>
+      </details>
+
+      <details class="case reveal" id="disclosures">
+        <summary class="case__sum">
+          <span class="case__idx">007</span>
+          <span class="case__main">
+            <span class="case__title">A Red Hat CVE and credited fixes beyond payments</span>
+            <span class="case__sub">SQL injection in Red Hat's rhsm-subscriptions, a login CSRF in the Dutch government's NL Wallet, two token-handling flaws in the SMART on FHIR client and an authorisation flaw in botble/api — each fixed and credited by the vendor.</span>
+            <span class="case__tags"><i>AppSec</i><i>Disclosure</i><i>Published</i></span>
+          </span>
+          <span class="case__chev" aria-hidden="true"></span>
+        </summary>
+        <div class="case__panel">
+          <p>Not every report fits one family of SDKs. These went to a large vendor, a government team and
+            open-source maintainers through their own disclosure channels. Each was fixed, and each names me
+            in the vendor's own record — a CVE page, release notes or a GitHub advisory.</p>
+          <ol class="flow"><li>Find</li><li>Prove</li><li>Report</li><li>Publish</li></ol>
+          <div class="adv" role="region" aria-label="Credited disclosures" tabindex="0">
+            <table class="adv__t">
+              <thead><tr><th>Advisory</th><th>Package</th><th>Issue</th><th>Severity</th><th>Fixed in</th></tr></thead>
+              <tbody>
+                <tr><td><a href="https://access.redhat.com/security/cve/CVE-2026-142124" target="_blank" rel="noopener"><code>CVE-2026-142124</code></a></td><td><code>rhsm-subscriptions</code> <span class="adv__eco" data-i18n-skip>Red Hat</span></td><td>SQL injection in conflicting-event lookup</td><td data-i18n-skip class="adv__sev adv__sev--high">Important 8.8</td><td>—</td></tr>
+                <tr><td><a href="https://github.com/MinBZK/nl-wallet/blob/main/wallet_docs/release-notes/v0.8.0.md#bug-fixes" target="_blank" rel="noopener"><code>v0.8.0 notes</code></a></td><td><code>nl-wallet</code> <span class="adv__eco" data-i18n-skip>NCSC-NL</span></td><td>Admin portal login CSRF: PKCE verifier not bound to the session</td><td class="adv__sev">Not rated</td><td><code>0.8.0</code></td></tr>
+                <tr><td><a href="https://github.com/smart-on-fhir/client-js/security/advisories/GHSA-57q5-w2q7-jjgq" target="_blank" rel="noopener"><code>GHSA-57q5-w2q7-jjgq</code></a></td><td><code>fhirclient</code> <span class="adv__eco" data-i18n-skip>npm</span></td><td>Access token sent to servers other than the FHIR server</td><td data-i18n-skip class="adv__sev adv__sev--moderate">Moderate 5.9</td><td><code>3.0.2</code></td></tr>
+                <tr><td><a href="https://github.com/smart-on-fhir/client-js/security/advisories/GHSA-88qp-9xrr-g5hm" target="_blank" rel="noopener"><code>GHSA-88qp-9xrr-g5hm</code></a></td><td><code>fhirclient</code> <span class="adv__eco" data-i18n-skip>npm</span></td><td>URL parameters override the configured issuer and client</td><td data-i18n-skip class="adv__sev adv__sev--moderate">Moderate 6.5</td><td><code>3.0.2</code></td></tr>
+                <tr><td><a href="https://github.com/botble/api/releases/tag/2.1.24" target="_blank" rel="noopener"><code>2.1.24 notes</code></a></td><td><code>botble/api</code> <span class="adv__eco" data-i18n-skip>Composer</span></td><td>Device-token registration accepted another account</td><td class="adv__sev">Not rated</td><td><code>2.1.24</code></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <dl class="facts facts--inline">
+            <div><dt>Published</dt><dd>1 CVE, 2 GitHub advisories and 2 release-note credits, November–December 2026</dd></div>
+            <div><dt>Weakness</dt><dd>SQL injection, session binding, token scoping and authorisation</dd></div>
+            <div><dt>Credit</dt><dd>Named by the vendor on every item. The two advisories bring the published total to sixteen.</dd></div>
+          </dl>
+          <p class="case__proof"><b>What it demonstrates</b> That the method is not tied to one codebase: the
+            same questions about identity and trust hold up against a Red Hat service, a government wallet and a
+            healthcare client library.</p>
         </div>
       </details>
     </div>

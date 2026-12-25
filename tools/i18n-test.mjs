@@ -157,6 +157,9 @@ const expectedEnglish = [
   '  "identity":    ["microsoft 365", "endpoint support"],',
   '  "scripting":   ["bash", "powershell", "python"],',
   '  "practice":    ["documentation", "backups", "troubleshooting"]',
+  /* disclosures.md: identifiers, a CVE ID and version numbers read the same in both languages. */
+  'EventRecordRepository.findConflictingEvents. CVE-2026-142124,',
+  'Important, CVSS 8.8.', 'v0.8.0.',
 ]);
 const unexpected = untranslated.filter((l) => !expectedEnglish.some((e) => e.trim() === l.trim()));
 if (unexpected.length) {
