@@ -81,6 +81,22 @@
   addEventListener('hashchange', openLinkedCase);
   openLinkedCase();
 
+  /* Hero credit boxes: each opens its own list in place; opening one closes the other. */
+  const proofBtns = $$('.proof[aria-controls]');
+  const setProof = (btn, open) => {
+    const panel = document.getElementById(btn.getAttribute('aria-controls'));
+    if (!panel) return;
+    btn.setAttribute('aria-expanded', String(open));
+    panel.classList.toggle('is-open', open);
+    panel.inert = !open;
+  };
+  proofBtns.forEach((btn) => btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    proofBtns.forEach((other) => setProof(other, other === btn && open));
+  }));
+  /* Links inside a panel lead to the full case: close the panel so the hero settles back. */
+  $$('.proof__foot a').forEach((a) => a.addEventListener('click', () => proofBtns.forEach((b) => setProof(b, false))));
+
   /* Reveal on scroll.
      threshold is 0, not a fraction: with a fraction, an element has to be that
      proportion visible before it fires, so the last short line in a section can
